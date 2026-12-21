@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAR Transport — Sales & Operations Dashboard</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div><h1>SAR Transport</h1><p>Sales &amp; operations dashboard · Sep–Nov 2026 bookings · amounts in INR · as of 15 Dec 2026</p></div>
+  <nav>
+    <button class="tab active" data-tab="dash">Dashboard</button>
+    <button class="tab" data-tab="quality">Data quality</button>
+    <button class="tab" data-tab="crm">Enquiry tracker</button>
+  </nav>
+</header>
+
+<main id="dash" class="page">
+  <section class="filters" aria-label="Filters">
+    <label>Month <select id="f-month"></select></label>
+    <label>Zone <select id="f-zone"></select></label>
+    <label>Branch <select id="f-branch"></select></label>
+    <label>Salesperson <select id="f-sales"></select></label>
+    <label>Mode <select id="f-mode"></select></label>
+    <label>Direction <select id="f-dir"></select></label>
+    <button id="f-reset">Reset</button>
+  </section>
+  <p class="note" id="scope-note"></p>
+  <section class="kpis" id="kpis"></section>
+
+  <section class="grid2">
+    <div class="card"><h2>Revenue by month</h2><div id="monthly"></div></div>
+    <div class="card"><h2>Zones compared</h2><div id="zones"></div></div>
+  </section>
+  <section class="card"><h2>Branches compared</h2><div id="branches" class="scroll"></div></section>
+  <section class="card"><h2>Salesperson ranking <span class="sub">(by revenue; GP shown alongside)</span></h2>
+    <div id="sales" class="scroll"></div></section>
+  <section class="card"><h2>Exceptions — needs attention</h2>
+    <div class="exc-tabs">
+      <button data-exc="neg" class="active">Negative margin</button>
+      <button data-exc="unpaid">Unpaid &gt; 60 days</button>
+      <button data-exc="noinv">Delivered, no invoice</button>
+    </div>
+    <div id="exceptions" class="scroll"></div>
+  </section>
+</main>
+
+<main id="quality" class="page hidden"></main>
+
+<main id="crm" class="page hidden">
+  <section class="card">
+    <h2>Add enquiry</h2>
+    <form id="enq-form">
+      <label>Customer* <input name="customer" required></label>
+      <label>Contact <input name="contact" placeholder="name / phone / email"></label>
+      <label>Mode <select name="mode"><option>Air</option><option>Sea</option></select></label>
+      <label>Origin <input name="origin" placeholder="e.g. BOM / INNSA"></label>
+      <label>Destination <input name="destination" placeholder="e.g. DXB / NLRTM"></label>
+      <label>Expected volume <input name="volume" placeholder="e.g. 2 TEU/month"></label>
+      <label>Follow-up date* <input name="followup" type="date" required></label>
+      <button type="submit">Add enquiry</button>
+    </form>
+    <p class="note">Saved in this browser (localStorage). Production approach is in the README.</p>
+  </section>
+  <section class="kpis" id="crm-kpis"></section>
+  <section class="card"><h2>Due today &amp; overdue</h2><div id="crm-due"></div></section>
+  <section class="card"><h2>All enquiries</h2><div id="crm-list" class="scroll"></div></section>
+</main>
+
+<footer>Cleaned from the supplied dataset — every correction is listed under Data quality. Cancelled jobs are excluded from KPIs.</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>

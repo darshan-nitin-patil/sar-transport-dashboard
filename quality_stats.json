@@ -1,0 +1,160 @@
+{
+ "raw_rows": 1530,
+ "raw_revenue_naive": 342963333.47,
+ "raw_gp_naive": 48569072.910000026,
+ "exact_duplicates_removed": 30,
+ "duplicate_examples": [
+  "SAR26094",
+  "SAR27221",
+  "SAR26793",
+  "SAR27390",
+  "SAR26732"
+ ],
+ "dates_swapped_back": 1293,
+ "salesperson_variants": {
+  "before": 30,
+  "after": 24
+ },
+ "wrong_zone_rows": 6,
+ "wrong_zone_examples": [
+  "SAR26851",
+  "SAR26002",
+  "SAR26989",
+  "SAR27357",
+  "SAR26229"
+ ],
+ "currency_counts": {
+  "INR": 1380,
+  "USD": 68,
+  "AED": 52
+ },
+ "extra_zero_corrected": [
+  {
+   "job_no": "SAR26703",
+   "field": "revenue",
+   "from": 1344200.0,
+   "to": 134420.0
+  },
+  {
+   "job_no": "SAR27487",
+   "field": "revenue",
+   "from": 5445100.0,
+   "to": 544510.0
+  },
+  {
+   "job_no": "SAR26691",
+   "field": "cost",
+   "from": 3771900.0,
+   "to": 377190.0
+  },
+  {
+   "job_no": "SAR26726",
+   "field": "revenue",
+   "from": 1415300.0,
+   "to": 141530.0
+  },
+  {
+   "job_no": "SAR27266",
+   "field": "cost",
+   "from": 1400000.0,
+   "to": 140000.0
+  },
+  {
+   "job_no": "SAR27037",
+   "field": "revenue",
+   "from": 691300.0,
+   "to": 69130.0
+  },
+  {
+   "job_no": "SAR26802",
+   "field": "cost",
+   "from": 3403000.0,
+   "to": 340300.0
+  },
+  {
+   "job_no": "SAR27472",
+   "field": "cost",
+   "from": 1645700.0,
+   "to": 164570.0
+  },
+  {
+   "job_no": "SAR26626",
+   "field": "cost",
+   "from": 1603100.0,
+   "to": 160310.0
+  }
+ ],
+ "as_of": "2026-12-15",
+ "cancelled_rows": 115,
+ "cancelled_with_revenue": [
+  "SAR26655",
+  "SAR26178",
+  "SAR27256",
+  "SAR26909",
+  "SAR27424",
+  "SAR26914",
+  "SAR26504",
+  "SAR27348",
+  "SAR26983",
+  "SAR26679"
+ ],
+ "delivered_no_invoice": [
+  "SAR26291",
+  "SAR27046",
+  "SAR27056",
+  "SAR26492",
+  "SAR26325",
+  "SAR26049",
+  "SAR27008",
+  "SAR26015",
+  "SAR26927",
+  "SAR26130",
+  "SAR27113",
+  "SAR26785",
+  "SAR26548",
+  "SAR26509",
+  "SAR27422",
+  "SAR26781",
+  "SAR27156",
+  "SAR26461"
+ ],
+ "invoice_before_booking": [
+  "SAR26205",
+  "SAR27164",
+  "SAR27450",
+  "SAR26230",
+  "SAR26164",
+  "SAR27129",
+  "SAR26306",
+  "SAR27312",
+  "SAR26544",
+  "SAR27467",
+  "SAR26848"
+ ],
+ "negative_margin": [
+  "SAR27207",
+  "SAR26082",
+  "SAR26362",
+  "SAR26304",
+  "SAR26027",
+  "SAR27364",
+  "SAR27052",
+  "SAR26756",
+  "SAR26846",
+  "SAR26428",
+  "SAR27043",
+  "SAR27033",
+  "SAR26105",
+  "SAR27048",
+  "SAR26446"
+ ],
+ "unpaid_over_60": 175,
+ "clean_rows": 1500,
+ "live_rows": 1385,
+ "clean_revenue_inr": 355126814.88,
+ "clean_gp_inr": 54235783.04000001,
+ "clean_gp_pct": 15.27222974089599,
+ "avg_pay_days": 42.65924276169265,
+ "median_pay_days": 41.0,
+ "paid_jobs": 449
+}
